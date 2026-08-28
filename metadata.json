@@ -1,0 +1,6 @@
+{
+  "name": "Pongal Paati",
+  "description": "Digital Heirloom Traditions - Authentic handcrafted Sakkarai Pongal, South Indian sweets, and e-commerce experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
